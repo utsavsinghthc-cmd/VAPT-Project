@@ -1,0 +1,14 @@
+1. Open Port Discovery
+- Port 3000 was found open hosting OWASP Juice Shop.
+
+2. Service Enumeration
+- Nmap service detection identified web application services.
+
+3. SQL Injection Testing
+- Authentication parameters were tested using safe SQL injection payloads in a controlled environment.
+
+4. Cross-Site Scripting (XSS)
+- Input fields were tested for reflected/stored XSS behavior using harmless payloads.
+
+5. HTTP Request Analysis
+- Burp Suite was used to intercept and analyze HTTP requests and responses.
